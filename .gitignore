@@ -1,0 +1,16 @@
+/build*/
+/local-deps/
+*.user
+*.log
+*.zip
+*.wav
+*.vst3
+*.pdb
+*.exe
+*.png
+
+/run-local-build.cmd
+
+/third_party/
+!screenshots/
+!screenshots/*.png

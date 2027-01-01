@@ -1,0 +1,16 @@
+{
+  "juce": {
+    "url": "https://github.com/juce-framework/JUCE",
+    "commit": "a8ae6edda6d3be78a139ec5e429dc57ef047e82a",
+    "license": "GPL-3.0-only option; per-module notices"
+  },
+  "asio_sdk": {
+    "url": "https://github.com/audiosdk/asio",
+    "commit": "496a0765b8bb9c26f764f22f9a9712a937177db2",
+    "license": "GPL-3.0-only option; per-file notices"
+  },
+  "vst3_sdk": {
+    "source": "Bundled in pinned JUCE modules",
+    "license": "GPL-3.0-only option; per-file notices"
+  }
+}
